@@ -1,0 +1,4 @@
+(library
+ (name migralint)
+ (public_name migralint)
+ (libraries unix str))

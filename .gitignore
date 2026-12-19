@@ -1,0 +1,30 @@
+# OCaml / Dune build artifacts
+_build/
+*.install
+*.merlin
+.merlin
+*.cmt
+*.cmti
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.a
+*.o
+*.so
+*.byte
+*.native
+*.exe
+
+# Opam / editor / OS
+_opam/
+.opam-switch/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.log
