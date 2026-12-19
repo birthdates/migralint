@@ -18,11 +18,14 @@ jobs:
         with:
           ocaml-compiler: 5.2.x
 
+      - name: Install dependencies
+        run: opam install . --deps-only --with-test -y
+
       - name: Build with Dune
-        run: dune build
+        run: opam exec -- dune build
 
       - name: Run test suite
-        run: dune test
+        run: opam exec -- dune test
 
       - name: Run demo scan
         run: _build/default/bin/main.exe demo --fail-on none
